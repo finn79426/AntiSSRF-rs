@@ -3,7 +3,7 @@
 # AntiSSRF-rs
 
 [![Crates.io](https://img.shields.io/crates/v/antissrf-rs)](https://crates.io/crates/antissrf)
-[![Docs.rs](https://docs.rs/antissrf/badge.svg)](https://docs.rs/antissrf-rs)
+[![Docs.rs](https://docs.rs/antissrf/badge.svg)](https://docs.rs/antissrf)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Rust](https://img.shields.io/badge/rust-2024%20edition-orange.svg)](https://blog.rust-lang.org/)
 
