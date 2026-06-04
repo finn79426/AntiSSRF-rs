@@ -2,6 +2,8 @@ pub mod cidr;
 pub mod domains;
 pub mod error;
 pub mod ip_address_ranges;
+#[cfg(feature = "reqwest-integration")]
+pub mod network;
 pub mod policy;
 pub mod uri_validator;
 
