@@ -13,11 +13,6 @@
 
 ---
 
-## Languages
-
-- [English](README.md)
-- [繁體中文](README.zh-TW.md)
-
 ## Overview
 
 AntiSSRF-rs is a Rust version of Microsoft's AntiSSRF library, designed to prevent **Server-Side Request Forgery (SSRF)** attacks by validating every outbound network request against a configurable security policy. It integrates seamlessly with [`reqwest`](https://docs.rs/reqwest) and [`reqwest-middleware`](https://docs.rs/reqwest-middleware) to provide DNS-level IP blocking, header validation, protocol enforcement, and redirect-chain re-validation.
