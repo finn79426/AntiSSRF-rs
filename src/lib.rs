@@ -53,7 +53,7 @@
 //!
 //! ```toml
 //! [dependencies]
-//! antissrf = { version = "0.1", default-features = false }
+//! antissrf = { version = "0.1.1", default-features = false }
 //! ```
 //!
 //! # Usage Patterns

@@ -36,7 +36,7 @@ AntiSSRF-rs is a Rust version of Microsoft's AntiSSRF library, designed to preve
 
 ```toml
 [dependencies]
-antissrf = "0.1"
+antissrf = "0.1.1"
 ```
 
 Or with explicit feature control:
@@ -44,10 +44,10 @@ Or with explicit feature control:
 ```toml
 [dependencies]
 # Core only (no HTTP client dependencies)
-antissrf = { version = "0.1", default-features = false }
+antissrf = { version = "0.1.1", default-features = false }
 
 # Full reqwest integration (default)
-antissrf = { version = "0.1", features = ["reqwest-integration"] }
+antissrf = { version = "0.1.1", features = ["reqwest-integration"] }
 ```
 
 #### 2. Basic Policy
