@@ -1,0 +1,10 @@
+*.local.*
+.claude
+.omo
+examples
+plans
+target
+AGENTS.md
+CLAUDE.md
+
+
