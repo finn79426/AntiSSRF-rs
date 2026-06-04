@@ -1,5 +1,7 @@
 pub mod cidr;
+pub mod domains;
 pub mod error;
+pub mod ip_address_ranges;
 
 pub use cidr::CIDRBlock;
 pub use error::AntiSSRFError;
